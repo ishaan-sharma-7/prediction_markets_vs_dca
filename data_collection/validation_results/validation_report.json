@@ -1,0 +1,339 @@
+{
+  "analysis_time": "2026-01-22T18:59:08.934454+00:00",
+  "kalshi_file": "/Users/ishaansharma/prediction_markets_vs_dca/data_collection/kalshi_data/btc_historical_20260122_183819.json",
+  "btc_file": "/Users/ishaansharma/prediction_markets_vs_dca/data_collection/kalshi_data/btc_spot_prices.json",
+  "primary_market": "KXBTCMINY-27JAN01-60000.00",
+  "n_observations": 508,
+  "date_range": {
+    "start": "2026-01-01T06:00:00+00:00",
+    "end": "2026-01-22T18:00:00+00:00"
+  },
+  "test1_lead_lag": [
+    {
+      "lag_hours": -12,
+      "correlation": 0.0173081540042863,
+      "p_value": 0.7008766634583253,
+      "significant": false,
+      "n_observations": 495,
+      "interpretation": "Kalshi LEADS BTC"
+    },
+    {
+      "lag_hours": -11,
+      "correlation": -0.06237660600377014,
+      "p_value": 0.16542991124386708,
+      "significant": false,
+      "n_observations": 496,
+      "interpretation": "Kalshi LEADS BTC"
+    },
+    {
+      "lag_hours": -10,
+      "correlation": 0.12098215602256734,
+      "p_value": 0.006928763628142415,
+      "significant": true,
+      "n_observations": 497,
+      "interpretation": "Kalshi LEADS BTC"
+    },
+    {
+      "lag_hours": -9,
+      "correlation": -0.030928754598788893,
+      "p_value": 0.49105378858597326,
+      "significant": false,
+      "n_observations": 498,
+      "interpretation": "Kalshi LEADS BTC"
+    },
+    {
+      "lag_hours": -8,
+      "correlation": 0.010256580384879093,
+      "p_value": 0.8192217486500333,
+      "significant": false,
+      "n_observations": 499,
+      "interpretation": "Kalshi LEADS BTC"
+    },
+    {
+      "lag_hours": -7,
+      "correlation": -0.022541045096444858,
+      "p_value": 0.6150799681237524,
+      "significant": false,
+      "n_observations": 500,
+      "interpretation": "Kalshi LEADS BTC"
+    },
+    {
+      "lag_hours": -6,
+      "correlation": -0.029235175683271566,
+      "p_value": 0.5138356986660455,
+      "significant": false,
+      "n_observations": 501,
+      "interpretation": "Kalshi LEADS BTC"
+    },
+    {
+      "lag_hours": -5,
+      "correlation": 0.046190732736688944,
+      "p_value": 0.3016547894185694,
+      "significant": false,
+      "n_observations": 502,
+      "interpretation": "Kalshi LEADS BTC"
+    },
+    {
+      "lag_hours": -4,
+      "correlation": -0.0034931321269629674,
+      "p_value": 0.9377102367587213,
+      "significant": false,
+      "n_observations": 503,
+      "interpretation": "Kalshi LEADS BTC"
+    },
+    {
+      "lag_hours": -3,
+      "correlation": 0.01620242872463882,
+      "p_value": 0.7167062786487008,
+      "significant": false,
+      "n_observations": 504,
+      "interpretation": "Kalshi LEADS BTC"
+    },
+    {
+      "lag_hours": -2,
+      "correlation": -0.07985758412703418,
+      "p_value": 0.07297399345187656,
+      "significant": false,
+      "n_observations": 505,
+      "interpretation": "Kalshi LEADS BTC"
+    },
+    {
+      "lag_hours": -1,
+      "correlation": -0.03202614957213666,
+      "p_value": 0.4722560686787143,
+      "significant": false,
+      "n_observations": 506,
+      "interpretation": "Kalshi LEADS BTC"
+    },
+    {
+      "lag_hours": 0,
+      "correlation": -0.02781778894489777,
+      "p_value": 0.5320113494810889,
+      "significant": false,
+      "n_observations": 507,
+      "interpretation": "Contemporaneous"
+    },
+    {
+      "lag_hours": 1,
+      "correlation": -0.08144837522815182,
+      "p_value": 0.06715322355138945,
+      "significant": false,
+      "n_observations": 506,
+      "interpretation": "Kalshi LAGS BTC"
+    },
+    {
+      "lag_hours": 2,
+      "correlation": -0.01629568538444589,
+      "p_value": 0.7148749600928335,
+      "significant": false,
+      "n_observations": 505,
+      "interpretation": "Kalshi LAGS BTC"
+    },
+    {
+      "lag_hours": 3,
+      "correlation": -0.0006731414662532256,
+      "p_value": 0.9879727708969842,
+      "significant": false,
+      "n_observations": 504,
+      "interpretation": "Kalshi LAGS BTC"
+    },
+    {
+      "lag_hours": 4,
+      "correlation": 0.004056149038097118,
+      "p_value": 0.9276960210027229,
+      "significant": false,
+      "n_observations": 503,
+      "interpretation": "Kalshi LAGS BTC"
+    },
+    {
+      "lag_hours": 5,
+      "correlation": -0.018324742733411774,
+      "p_value": 0.6821116700685245,
+      "significant": false,
+      "n_observations": 502,
+      "interpretation": "Kalshi LAGS BTC"
+    },
+    {
+      "lag_hours": 6,
+      "correlation": -0.02699124012840266,
+      "p_value": 0.5466773716287308,
+      "significant": false,
+      "n_observations": 501,
+      "interpretation": "Kalshi LAGS BTC"
+    },
+    {
+      "lag_hours": 7,
+      "correlation": -0.0038093276122128233,
+      "p_value": 0.932288206428865,
+      "significant": false,
+      "n_observations": 500,
+      "interpretation": "Kalshi LAGS BTC"
+    },
+    {
+      "lag_hours": 8,
+      "correlation": 0.03620009627624126,
+      "p_value": 0.41973252565232133,
+      "significant": false,
+      "n_observations": 499,
+      "interpretation": "Kalshi LAGS BTC"
+    },
+    {
+      "lag_hours": 9,
+      "correlation": -0.04000091368454743,
+      "p_value": 0.3730524182927693,
+      "significant": false,
+      "n_observations": 498,
+      "interpretation": "Kalshi LAGS BTC"
+    },
+    {
+      "lag_hours": 10,
+      "correlation": -0.06795232440061563,
+      "p_value": 0.13032298762936428,
+      "significant": false,
+      "n_observations": 497,
+      "interpretation": "Kalshi LAGS BTC"
+    },
+    {
+      "lag_hours": 11,
+      "correlation": 0.017703107907465463,
+      "p_value": 0.6940957130396067,
+      "significant": false,
+      "n_observations": 496,
+      "interpretation": "Kalshi LAGS BTC"
+    },
+    {
+      "lag_hours": 12,
+      "correlation": -0.009501660859695678,
+      "p_value": 0.8329895627247467,
+      "significant": false,
+      "n_observations": 495,
+      "interpretation": "Kalshi LAGS BTC"
+    }
+  ],
+  "test2_velocity": [
+    {
+      "horizon_hours": 1,
+      "correlation": -0.03202614957213666,
+      "p_value": 0.4722560686787143,
+      "significant": false,
+      "n_observations": 506
+    },
+    {
+      "horizon_hours": 3,
+      "correlation": -0.05651165782178177,
+      "p_value": 0.2053177611708202,
+      "significant": false,
+      "n_observations": 504
+    },
+    {
+      "horizon_hours": 6,
+      "correlation": -0.03666575758557218,
+      "p_value": 0.4128342684128038,
+      "significant": false,
+      "n_observations": 501
+    },
+    {
+      "horizon_hours": 12,
+      "correlation": -0.01865092302930902,
+      "p_value": 0.678915295768639,
+      "significant": false,
+      "n_observations": 495
+    },
+    {
+      "horizon_hours": 24,
+      "correlation": -0.024037646024150896,
+      "p_value": 0.5982012612694881,
+      "significant": false,
+      "n_observations": 483
+    }
+  ],
+  "test3_stabilization": {
+    "low_kalshi_vol_btc_volatility_mean": 0.23292329975162118,
+    "high_kalshi_vol_btc_volatility_mean": 0.26712220944485143,
+    "t_statistic": -1.256651921024734,
+    "t_test_pvalue": 0.20946529405505093,
+    "volatility_correlation": 0.0863627781216271,
+    "volatility_corr_pvalue": 0.052902725015780035,
+    "n_low_vol_periods": 324,
+    "n_high_vol_periods": 179
+  },
+  "test4_divergence": [
+    {
+      "lower_strike": 60000.0,
+      "higher_strike": 65000.0,
+      "spread_vs_return_corr": 0.056302309556800705,
+      "p_value": 0.20700408360372893,
+      "significant": "False",
+      "n_observations": 504,
+      "interpretation": "No clear relationship"
+    },
+    {
+      "lower_strike": 65000.0,
+      "higher_strike": 70000.0,
+      "spread_vs_return_corr": -0.03887906907410387,
+      "p_value": 0.3842314303011484,
+      "significant": "False",
+      "n_observations": 503,
+      "interpretation": "No clear relationship"
+    },
+    {
+      "lower_strike": 70000.0,
+      "higher_strike": 72000.0,
+      "spread_vs_return_corr": -0.029136178337726616,
+      "p_value": 0.5212217203916465,
+      "significant": "False",
+      "n_observations": 487,
+      "interpretation": "No clear relationship"
+    },
+    {
+      "lower_strike": 72000.0,
+      "higher_strike": 74000.0,
+      "spread_vs_return_corr": -0.06506305121809251,
+      "p_value": 0.15509573194238818,
+      "significant": "False",
+      "n_observations": 479,
+      "interpretation": "No clear relationship"
+    },
+    {
+      "lower_strike": 74000.0,
+      "higher_strike": 76000.0,
+      "spread_vs_return_corr": 0.061169258195384706,
+      "p_value": 0.17642421707371247,
+      "significant": "False",
+      "n_observations": 490,
+      "interpretation": "No clear relationship"
+    },
+    {
+      "lower_strike": 76000.0,
+      "higher_strike": 78000.0,
+      "spread_vs_return_corr": -0.038712253019582796,
+      "p_value": 0.3881809171538762,
+      "significant": "False",
+      "n_observations": 499,
+      "interpretation": "No clear relationship"
+    },
+    {
+      "lower_strike": 78000.0,
+      "higher_strike": 80000.0,
+      "spread_vs_return_corr": 0.017963469870197497,
+      "p_value": 0.6880468790672278,
+      "significant": "False",
+      "n_observations": 502,
+      "interpretation": "No clear relationship"
+    }
+  ],
+  "test5_plots": [
+    "/Users/ishaansharma/prediction_markets_vs_dca/data_collection/validation_results/week_1_analysis.png",
+    "/Users/ishaansharma/prediction_markets_vs_dca/data_collection/validation_results/week_2_analysis.png",
+    "/Users/ishaansharma/prediction_markets_vs_dca/data_collection/validation_results/week_3_analysis.png",
+    "/Users/ishaansharma/prediction_markets_vs_dca/data_collection/validation_results/week_4_analysis.png"
+  ],
+  "correlation_heatmap": "/Users/ishaansharma/prediction_markets_vs_dca/data_collection/validation_results/lead_lag_correlation.png",
+  "recommendation": {
+    "meets_threshold": false,
+    "n_significant_predictive_lags": 0,
+    "n_significant_velocity_horizons": 0,
+    "threshold_correlation": 0.2,
+    "threshold_pvalue": 0.05
+  }
+}

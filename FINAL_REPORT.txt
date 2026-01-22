@@ -1,0 +1,77 @@
+KALSHI BTC PREDICTION MARKET SIGNAL ANALYSIS
+Report - January 22, 2026
+============================================================
+
+OBJECTIVE
+---------
+Determine if Kalshi prediction market data can predict Bitcoin price
+movements before investing more time in hourly data collection.
+
+DATA COLLECTION
+---------------
+1. Kalshi Data
+   - Market: KXBTCMINY-27JAN01 ("How low will Bitcoin get in 2026?")
+   - 8 markets across strikes: $50k, $60k, $65k, $70k, $72k, $74k, $76k, $78k, $80k
+   - 4,032 hourly candlesticks (Jan 1-22, 2026)
+   - Source: Kalshi API with RSA-signed authentication
+
+2. Bitcoin Spot Prices
+   - Hourly BTC/USD prices for matching period
+   - Source: CoinGecko API (free tier)
+   - 508 merged observations after alignment
+
+METHODOLOGY
+-----------
+Five validation tests with significance threshold: |r| >= 0.20, p < 0.05
+
+Test 1: Lead/Lag Correlation (-12 to +12 hours)
+  - Compared probability changes to BTC returns at various offsets
+  - Negative lag = Kalshi leads (predictive signal)
+
+Test 2: Velocity Prediction
+  - Rate of probability change vs future returns (1/3/6/12/24h horizons)
+
+Test 3: Stabilization Hypothesis
+  - BTC volatility during low vs high Kalshi volatility periods
+
+Test 4: Multi-Strike Divergence
+  - Spread changes between adjacent strikes vs BTC returns
+
+Test 5: Visual Inspection
+  - Weekly plots of BTC price, Kalshi probability, velocity, volume
+
+RESULTS
+-------
+Test 1: No predictive correlations met threshold
+  - Best predictive lag (-10h): r=+0.12, p=0.007 (below 0.20 threshold)
+  - All other lags: |r| < 0.10
+
+Test 2: No velocity signal
+  - All horizons: |r| < 0.06, p > 0.20
+
+Test 3: No stabilization effect
+  - Low Kalshi vol BTC volatility: 0.23%
+  - High Kalshi vol BTC volatility: 0.27%
+  - T-test p=0.21 (not significant)
+
+Test 4: No divergence signal
+  - All strike pairs: |r| < 0.07, p > 0.15
+
+Test 5: Visual inspection
+  - No obvious leading patterns in weekly charts
+
+DECISION
+--------
+✗ DO NOT CONTINUE HOURLY DATA COLLECTION
+
+Rationale:
+- Zero correlations met the |r| >= 0.20 threshold
+- Strongest signal (r=0.12 at -10h lag) is weak and likely noise
+- No evidence Kalshi probability changes lead BTC price movements
+- 508 observations is sufficient to detect moderate correlations
+
+The data suggests Kalshi BTC minimum markets either:
+1. React to BTC price changes (not predictive)
+2. Have no meaningful relationship with short-term BTC movements
+3. May only be useful for longer-term (monthly) directional signals
+
